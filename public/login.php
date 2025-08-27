@@ -25,8 +25,9 @@ include __DIR__ . '/../includes/page_start.php';
     </div>
     <div class="flex items-center justify-center gap-3">
       <button class="px-5 py-3 rounded-2xl bg-black text-white font-semibold">เข้าสู่ระบบ</button>
-      <a href="/register.php" class="text-sm underline">สมัครสมาชิก</a>
+      <a href="/volunteer-clubv2/public/register.php" class="text-sm underline">สมัครสมาชิก</a>
     </div>
   </form>
 </div>
 <?php include __DIR__ . '/../includes/page_end.php'; ?>
+

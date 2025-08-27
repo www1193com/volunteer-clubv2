@@ -1,0 +1,87 @@
+# ----------------------------
+# OS junk
+# ----------------------------
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+desktop.ini
+
+# ----------------------------
+# IDE / Editor
+# ----------------------------
+.vscode/
+.idea/
+*.iml
+*.code-workspace
+*.sublime-project
+*.sublime-workspace
+.nbproject/
+.phpstorm.meta.php
+
+# ----------------------------
+# Logs / cache / temp
+# ----------------------------
+logs/
+*.log
+storage/
+cache/
+tmp/
+temp/
+session/
+*.pid
+
+# PHPUnit (ถ้าใช้)
+.phpunit.result.cache
+coverage/
+
+# ----------------------------
+# Env / Secrets (ห้ามขึ้น Git)
+# ----------------------------
+.env
+.env.*
+*.env
+# ถ้าคุณเก็บคีย์อื่น ๆ
+*.key
+*.pem
+
+# ----------------------------
+# Uploads (มีไฟล์จริง แต่ไม่ควรขึ้น Git)
+# ----------------------------
+public/uploads/*
+!public/uploads/.gitkeep
+
+# ----------------------------
+# Database dumps / backup
+# (ยกเว้นสคีมาที่ตั้งใจแช่ใน repo)
+# ----------------------------
+*.sql
+*.sql.gz
+*.dump
+database/*.sql
+!database/schema.sql
+
+# ----------------------------
+# Build artifacts / Archives
+# ----------------------------
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.rar
+
+# ----------------------------
+# Node / Composer (เผื่ออนาคต)
+# ----------------------------
+node_modules/
+bower_components/
+vendor/
+composer.phar
+yarn.lock
+package-lock.json
+
+# ----------------------------
+# Web server runtime (หากมี)
+# ----------------------------
+# .htaccess มักอยากเก็บใน repo จึง "ไม่" ignore
+# ถ้าต้องการกันไฟล์คอนฟิกบางตัวเพิ่มเองภายหลัง
